@@ -1,0 +1,1 @@
+- [x] 1. Installed GitHub CLI (PATH refresh later)\n
